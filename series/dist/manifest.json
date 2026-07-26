@@ -1,0 +1,267 @@
+{
+  "series": "Java SDE-2 Interview Preparation Series",
+  "author": "Vinay Reddy Kalluri",
+  "release_date": "2026-07-25",
+  "public_stages": 18,
+  "physical_volumes": 28,
+  "volumes": [
+    {
+      "page_count": 198,
+      "sha256": "0f27d9ec9c92a8038cfeb7d319579244576e026a8359199b782e638e258015a3",
+      "bytes": 4145333,
+      "id": "03",
+      "stage": "3",
+      "title": "Java Foundations for Problem Solving",
+      "file": "Java-SDE2-DSA-03-Java-Foundations-for-Problem-Solving.pdf"
+    },
+    {
+      "page_count": 79,
+      "sha256": "66f7d6f1ebe64cf2a03296a1976e0a30c46f9ca7eb689e34679d6853b705b76f",
+      "bytes": 3837749,
+      "id": "02",
+      "stage": "2",
+      "title": "Time and Space Complexity for Java Interviews",
+      "file": "Java-SDE2-DSA-02-Time-and-Space-Complexity.pdf"
+    },
+    {
+      "page_count": 125,
+      "sha256": "9cee2e9176dab3c86e6a8f554b280b45e57fe3deab6c8bdc6039ce9508d9b8cc",
+      "bytes": 6248993,
+      "id": "01",
+      "stage": "1",
+      "title": "Number Systems and Math Foundations for DSA Interviews",
+      "file": "Java-SDE2-DSA-01-Number-Systems-and-Math-Foundations.pdf"
+    },
+    {
+      "page_count": 137,
+      "sha256": "757e8d73acc715aa65ba9f32589648c3fb2c73f8dfd6f50415e810c1cd8d7f59",
+      "bytes": 3973646,
+      "id": "01B",
+      "stage": "1",
+      "title": "Number Systems Interview Patterns and Rapid Revision",
+      "file": "Java-SDE2-DSA-01B-Number-Systems-Interview-Workbook.pdf"
+    },
+    {
+      "page_count": 109,
+      "sha256": "b7b0ed918ab0fc7e456a2c7d3c316e52cf3bd858d90dd7013b271b729d47e31b",
+      "bytes": 3901579,
+      "id": "04",
+      "stage": "4",
+      "title": "Bit Manipulation in Java",
+      "file": "Java-SDE2-DSA-04-Bit-Manipulation-in-Java.pdf"
+    },
+    {
+      "page_count": 95,
+      "sha256": "763a222e1d90cbaba28e81b100ba4656d5c7f4b0092118e4f2a78d9b193c4625",
+      "bytes": 4982030,
+      "id": "05",
+      "stage": "5",
+      "title": "Loop Mastery, Patterns, and Index Calculations",
+      "file": "Java-SDE2-DSA-05-Loop-Mastery-and-Index-Calculations.pdf"
+    },
+    {
+      "page_count": 40,
+      "sha256": "e7408f33269373eddd6b3892f94dbc5efb276f3d49286718f706503d23e38269",
+      "bytes": 3731035,
+      "id": "06",
+      "stage": "6",
+      "title": "Arrays and Array Problem-Solving Patterns",
+      "file": "Java-SDE2-DSA-06-Arrays-and-Array-Patterns.pdf"
+    },
+    {
+      "page_count": 32,
+      "sha256": "71110ca41583cb58ccf1d7b371f0b838df4c0224b64fee9e72913906675c3f44",
+      "bytes": 3709894,
+      "id": "07",
+      "stage": "7",
+      "title": "Strings and String Problem-Solving Patterns",
+      "file": "Java-SDE2-DSA-07-Strings-and-String-Patterns.pdf"
+    },
+    {
+      "page_count": 43,
+      "sha256": "b2cd004bf00401a79a5e5182e0c3cb14c6d87dc04af19ec88ef934b8e6a9a0c0",
+      "bytes": 3741890,
+      "id": "08",
+      "stage": "8",
+      "title": "Hashing: Maps, Sets, Frequency, and Prefix State",
+      "file": "Java-SDE2-DSA-08-Hashing-Maps-Sets-and-Prefix-State.pdf"
+    },
+    {
+      "page_count": 23,
+      "sha256": "0da58b6530945bcf2aa34083eb0ab266fd3a121155c23a9fb4e77343846314cc",
+      "bytes": 3682019,
+      "id": "09",
+      "stage": "9",
+      "title": "Recursion and Backtracking in Java",
+      "file": "Java-SDE2-DSA-09-Recursion-and-Backtracking.pdf"
+    },
+    {
+      "page_count": 24,
+      "sha256": "168a3a943cd25f1837748c80f67ff3bee78e5f0dd4ccbfb046c6285cbb9b0b53",
+      "bytes": 3680730,
+      "id": "10",
+      "stage": "10",
+      "title": "Linked Lists: Pointer Reasoning and Mutation",
+      "file": "Java-SDE2-DSA-10-Linked-Lists.pdf"
+    },
+    {
+      "page_count": 23,
+      "sha256": "59014c7a2010f2f1039a8120dd27775a7340339aaa0e4ea20fc2ed4515a851a9",
+      "bytes": 3682396,
+      "id": "11",
+      "stage": "11",
+      "title": "Stacks, Queues, Deques, and Monotonic Patterns",
+      "file": "Java-SDE2-DSA-11-Stacks-Queues-Deques-and-Monotonic-Patterns.pdf"
+    },
+    {
+      "page_count": 22,
+      "sha256": "ac938448d99e7700bfde482dbab0e2261700b9502232267a8bc4436c05d57659",
+      "bytes": 3680806,
+      "id": "12",
+      "stage": "12",
+      "title": "Binary Search: Bounds, Answers, and Invariants",
+      "file": "Java-SDE2-DSA-12-Binary-Search.pdf"
+    },
+    {
+      "page_count": 25,
+      "sha256": "e456eb4e0cebf643b5ca7ec4d7210c16cb9b8db6fc6b7a1588b0b3012261c793",
+      "bytes": 3685419,
+      "id": "13",
+      "stage": "13",
+      "title": "Trees, Binary Search Trees, and Tries",
+      "file": "Java-SDE2-DSA-13-Trees-BSTs-and-Tries.pdf"
+    },
+    {
+      "page_count": 24,
+      "sha256": "b91abd9a771e0a3757e572c0cc165ef7e5608fcefd19a28af093119ac8b607ed",
+      "bytes": 3683336,
+      "id": "14",
+      "stage": "14",
+      "title": "Heaps, Priority Queues, Selection, and Top-K",
+      "file": "Java-SDE2-DSA-14-Heaps-Priority-Queues-and-Top-K.pdf"
+    },
+    {
+      "page_count": 32,
+      "sha256": "1fa59f4a3ca423a5aa467a2b02e975f7803a5ce499543fe9cfbc16d1187bbc29",
+      "bytes": 3697439,
+      "id": "15",
+      "stage": "15",
+      "title": "Graphs: Traversal, Ordering, Paths, and Union-Find",
+      "file": "Java-SDE2-DSA-15-Graphs.pdf"
+    },
+    {
+      "page_count": 27,
+      "sha256": "d16879d8dcf8296186edea1cde8442ebcd3ccc88a5ea1f5520aee9f6f36c9aa9",
+      "bytes": 3690110,
+      "id": "16",
+      "stage": "16",
+      "title": "Greedy Algorithms: Recognition, Proofs, and Scheduling",
+      "file": "Java-SDE2-DSA-16-Greedy-Algorithms.pdf"
+    },
+    {
+      "page_count": 31,
+      "sha256": "c32e062729b6c1eca20e638c10ca3b9bfd2a44caeaf5446202d5b294d9dee3fe",
+      "bytes": 3697677,
+      "id": "17",
+      "stage": "17",
+      "title": "Dynamic Programming: State, Transitions, and Optimization",
+      "file": "Java-SDE2-DSA-17-Dynamic-Programming.pdf"
+    },
+    {
+      "page_count": 84,
+      "sha256": "c2c457c922372ca3461a40e51a5b1866ffb04633991a29b87c99a9a50ccb8c6a",
+      "bytes": 4468823,
+      "id": "18A",
+      "stage": "18",
+      "title": "Advanced Java A: JVM and Execution",
+      "file": "Java-SDE2-ADV-18A-JVM-and-Execution.pdf"
+    },
+    {
+      "page_count": 93,
+      "sha256": "740027b43253c49d0a47eb80de4295600c616753400fa4db7a9e38865c266cc0",
+      "bytes": 3900416,
+      "id": "18B",
+      "stage": "18",
+      "title": "Advanced Java B: Language, OOP, and Modern Java",
+      "file": "Java-SDE2-ADV-18B-Language-OOP-and-Modern-Java.pdf"
+    },
+    {
+      "page_count": 95,
+      "sha256": "5c97d02c6d8560b421b5ce59f3a3a7d4abfd7b320296b005042db5e6bcf8f3b2",
+      "bytes": 4128826,
+      "id": "18C",
+      "stage": "18",
+      "title": "Advanced Java C: Collections, Streams, and I/O",
+      "file": "Java-SDE2-ADV-18C-Collections-Streams-and-IO.pdf"
+    },
+    {
+      "page_count": 69,
+      "sha256": "fa18bfe08fafda533683db5777e69d21bd73e2ff9e69a4520dd0af50502d1f37",
+      "bytes": 4131950,
+      "id": "18D",
+      "stage": "18",
+      "title": "Advanced Java D: Concurrency and the Memory Model",
+      "file": "Java-SDE2-ADV-18D-Concurrency-and-Memory-Model.pdf"
+    },
+    {
+      "page_count": 47,
+      "sha256": "08e269a531bc69b6f14ceb65d81c3fd7d762516ea2ba3d93726506a0d3ae3e38",
+      "bytes": 3755169,
+      "id": "18E",
+      "stage": "18",
+      "title": "Advanced Java E: Performance, Diagnostics, and GC Incidents",
+      "file": "Java-SDE2-ADV-18E-Performance-Diagnostics-and-GC.pdf"
+    },
+    {
+      "page_count": 49,
+      "sha256": "0884564e99d19f8168dc5794c99f4629c0764b7e862bd0f43fa896ba31976b6c",
+      "bytes": 3767611,
+      "id": "18F",
+      "stage": "18",
+      "title": "Advanced Java F: Design, Backend, Testing, and Security",
+      "file": "Java-SDE2-ADV-18F-Design-Backend-Testing-and-Security.pdf"
+    },
+    {
+      "page_count": 95,
+      "sha256": "1408665109d561a5ac9faeb1e68fefe356ada72637f2ea62699868a2c5681bfd",
+      "bytes": 4004659,
+      "id": "18G",
+      "stage": "18",
+      "title": "Advanced Java G: Question Bank, Study Plan, and Reference",
+      "file": "Java-SDE2-ADV-18G-Question-Bank-Study-Plan-and-Reference.pdf"
+    },
+    {
+      "page_count": 67,
+      "sha256": "38755ea70163f4b0c1ddea75ef1e2e619b984b07f0de2a1ab66ebbcd1aee0fee",
+      "bytes": 3829641,
+      "id": "18H",
+      "stage": "18",
+      "title": "Advanced Java H: Spring Boot and REST APIs",
+      "file": "Java-SDE2-ADV-18H-Spring-Boot-and-REST.pdf"
+    },
+    {
+      "page_count": 64,
+      "sha256": "de72f9afe98847cce4717aeff670912103a1908f69ba056ae132f3eb156710b1",
+      "bytes": 3825470,
+      "id": "18I",
+      "stage": "18",
+      "title": "Advanced Java I: Persistence, SQL, JPA, and Caching",
+      "file": "Java-SDE2-ADV-18I-Persistence-SQL-and-Caching.pdf"
+    },
+    {
+      "page_count": 71,
+      "sha256": "271a82640763cc5c8bded96044d330ba4491041ff46b08b8b28e94711b5116a5",
+      "bytes": 3841365,
+      "id": "18J",
+      "stage": "18",
+      "title": "Advanced Java J: Distributed Systems and System Design",
+      "file": "Java-SDE2-ADV-18J-Distributed-Systems-and-System-Design.pdf"
+    }
+  ],
+  "index": {
+    "file": "Java-SDE2-Interview-Preparation-Series-Index.pdf",
+    "page_count": 13,
+    "sha256": "02ebc66639fa9bd4d830de4ea16af54939b9fe22df2d09d69aa73e6a927b1bbb",
+    "bytes": 3640471
+  }
+}

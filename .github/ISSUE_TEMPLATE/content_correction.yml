@@ -1,0 +1,53 @@
+name: Content correction
+description: Report an inaccurate, misleading, incomplete, or confusing explanation.
+title: "[Content]: "
+labels: [content, accuracy]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for helping improve technical accuracy and beginner clarity.
+  - type: input
+    id: location
+    attributes:
+      label: Volume, chapter, and page or source file
+      placeholder: "Volume 05, Chapter 2, PDF page 18"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current statement or problem
+      description: Quote only the minimum text needed or describe the diagram/code.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Proposed correction
+      description: Explain what should change and why.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Link primary documentation, a specification, or a minimal executable demonstration.
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Reader impact
+      options:
+        - Incorrect Java behavior or non-compiling code
+        - Misleading interview or complexity claim
+        - Missing prerequisite or edge case
+        - Confusing wording or sequence
+        - Typo or presentation issue
+    validations:
+      required: true
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Community agreement
+      options:
+        - label: I agree to follow the Code of Conduct.
+          required: true

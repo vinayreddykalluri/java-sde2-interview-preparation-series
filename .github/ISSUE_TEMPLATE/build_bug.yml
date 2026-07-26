@@ -1,0 +1,50 @@
+name: Build or PDF defect
+description: Report a reproducible build failure, clipped page, broken link, or publishing problem.
+title: "[Build]: "
+labels: [build, pdf]
+body:
+  - type: dropdown
+    id: defect
+    attributes:
+      label: Defect type
+      options:
+        - Build command fails
+        - Java validation fails
+        - Clipped or overlapping content
+        - Broken table, code block, or diagram
+        - Incorrect contents, bookmark, or link
+        - Missing or stale artifact
+        - Other publishing defect
+    validations:
+      required: true
+  - type: input
+    id: command
+    attributes:
+      label: Command or PDF location
+      placeholder: "python3 scripts/build_series.py --volume 05 --skip-index"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed result
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python, Java, Pandoc, Poppler, and relevant versions.
+  - type: checkboxes
+    id: conduct
+    attributes:
+      label: Community agreement
+      options:
+        - label: I agree to follow the Code of Conduct.
+          required: true

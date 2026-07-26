@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Study and usage questions
+    url: https://github.com/vinayreddykalluri/java-sde2-interview-preparation-series/discussions
+    about: Ask learning-path and book-usage questions in Discussions.
+  - name: Private security or data report
+    url: https://github.com/vinayreddykalluri/java-sde2-interview-preparation-series/security/policy
+    about: Follow the security policy instead of opening a public issue.

@@ -1,0 +1,47 @@
+name: Topic or exercise proposal
+description: Propose an original explanation, example, exercise, diagram, or learning improvement.
+title: "[Proposal]: "
+labels: [enhancement, discussion]
+body:
+  - type: input
+    id: reader
+    attributes:
+      label: Reader problem
+      description: What is the reader unable to understand or practice today?
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Best volume and chapter
+      description: Explain why this location follows prerequisite order.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed material
+      description: Outline intuition, example, dry run, failure, practice, and solution as relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: Scope boundaries and cross-references
+      description: What should remain in another book rather than be duplicated?
+  - type: textarea
+    id: attribution
+    attributes:
+      label: Originality and sources
+      description: Identify primary sources and any third-party material.
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Contribution terms
+      options:
+        - label: I understand accepted content is licensed under CC BY 4.0 and code under MIT.
+          required: true
+        - label: I agree to follow the Code of Conduct.
+          required: true
