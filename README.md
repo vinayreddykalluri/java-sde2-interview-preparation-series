@@ -4,6 +4,7 @@
 [![Book content: CC BY 4.0](https://img.shields.io/badge/book%20content-CC%20BY%204.0-C58A22)](LICENSE.md)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-087E8B)](LICENSE-CODE)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-2E7D66)](CONTRIBUTING.md)
+[![Latest release](https://img.shields.io/github/v/release/vinayreddykalluri/java-sde2-interview-preparation-series?label=download)](https://github.com/vinayreddykalluri/java-sde2-interview-preparation-series/releases/latest)
 
 A free, open-source, basics-to-advanced Java and DSA book series for SDE-2 interview preparation.
 
@@ -16,6 +17,8 @@ The project combines clear explanations, runnable Java 21 examples, visual dry r
 ## Read the books
 
 The release contains 28 focused topic PDFs plus one series index. All published PDFs are available in [`series/dist/`](series/dist/).
+
+[Download the latest release](https://github.com/vinayreddykalluri/java-sde2-interview-preparation-series/releases/latest) to get the modules as individually named PDF assets.
 
 - [Open the complete series index](series/dist/Java-SDE2-Interview-Preparation-Series-Index.pdf)
 - [Start with Java Foundations](series/dist/Java-SDE2-DSA-03-Java-Foundations-for-Problem-Solving.pdf)
@@ -177,6 +180,6 @@ Attribution does not imply endorsement. Java and related marks belong to their r
 
 ## Community
 
-Please read the [Code of Conduct](CODE_OF_CONDUCT.md). Ask usage questions through GitHub Discussions when enabled; use issues for actionable corrections or build defects. Security-sensitive reports should follow [SECURITY.md](SECURITY.md).
+Please read the [Code of Conduct](CODE_OF_CONDUCT.md). Ask usage questions through [GitHub Discussions](https://github.com/vinayreddykalluri/java-sde2-interview-preparation-series/discussions); use issues for actionable corrections or build defects. Security-sensitive reports should follow [SECURITY.md](SECURITY.md).
 
 If this project helps you, star the repository, share the learning path, report confusing sections, and contribute one improvement for the next reader.
