@@ -46,5 +46,5 @@
 - [x] Updated cover/index preview rendered and inspected
 - [x] Git repository initialized with publishable inventory only
 - [x] Public GitHub repository created
-- [ ] Initial branch pushed and draft release pull request opened
+- [x] Initial branch pushed and draft release pull request opened
 - [x] Repository topics, description, Discussions, and vulnerability reporting configured
